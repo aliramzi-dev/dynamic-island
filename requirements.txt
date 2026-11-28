@@ -1,0 +1,16 @@
+# Runtime dependencies (versions the release was built and tested with).
+# To build the executable also: pip install pyinstaller==6.22.3
+PySide6_Essentials==6.12.0
+psutil==7.2.2
+pycaw==20260927
+comtypes==1.4.17
+winrt-runtime==4.0.3
+winrt-Windows.ApplicationModel==4!10.0.28000.2705
+winrt-Windows.Devices.Radios==4!10.0.28000.2705
+winrt-Windows.Devices.WiFi==4!10.0.28000.2705
+winrt-Windows.Foundation==4!10.0.28000.2705
+winrt-Windows.Foundation.Collections==4!10.0.28000.2705
+winrt-Windows.Media.Control==4!10.0.28000.2705
+winrt-Windows.Storage.Streams==4!10.0.28000.2705
+winrt-Windows.UI.Notifications==4!10.0.28000.2705
+winrt-Windows.UI.Notifications.Management==4!10.0.28000.2705
